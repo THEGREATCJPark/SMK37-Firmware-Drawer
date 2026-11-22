@@ -10,7 +10,7 @@ export async function inspectPackage(input: Uint8Array): Promise<ValidatedPackag
   if (input.length < 960 || input.length > 2 * 1024 * 1024) throw new Error('패키지 크기가 허용 범위 밖입니다.');
   const bytes = input.slice();
   const identity = productOf(bytes);
-  if (!/^(SMK-37 Pro|SMK-37 Elite|MKE-P37)_(?:[3-9]\d{2}|480102|9533)$/.test(identity)) throw new Error('지원하는 SMK37 패키지 식별자가 아닙니다.');
+  if (!/^(SMK-37 Pro|SMK-37 Elite|MKE-P37)_(?:[3-9]\d{2}|480102|480103|9533|9535)$/.test(identity)) throw new Error('지원하는 SMK37 패키지 식별자가 아닙니다.');
   const image = logicalImage(bytes);
   if (!filesOk(image)) throw new Error('패키지 구조 또는 CRC가 올바르지 않습니다.');
   const entries = packageFiles(image);

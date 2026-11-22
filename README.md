@@ -1,12 +1,24 @@
-통합 설치: 카탈로그 7개 제품 모두 같은 웹에서 패키지를 받아 검사·설치합니다. 3개 모델에 대해 기존 공개 패키지 24개, +VA 3개 모델 항목(공통 파일), sloopDX 실험 포트 3개를 제공합니다. +VA는 Windows 개인 다운로드 도우미와 순정 V016 출발이 필요합니다. sloopDX는 실기 미검증 실험 버전입니다. [지원 범위와 사용법](docs/integrated-installation.md).
+# SMK37 Firmware Drawer
 
 웹 앱: https://thegreatcjpark.github.io/SMK37-Firmware-Drawer/
 
 main에 push하면 GitHub Actions에서 파일 검사·단위 시험·빌드를 거쳐 Pages로 배포합니다. Android Chrome에서는 메뉴의 홈 화면 추가/앱 설치로 사용할 수 있는 PWA입니다. APK는 제공하지 않습니다. 실제 Android USB 설치는 미검증입니다. 로컬 앱과 웹 앱의 보관함은 주소별로 별개이므로 필요한 파일을 내보내기/가져오기로 옮겨 주세요.
 
-# SMK37 Firmware Drawer
-
 SMK37 개인용 펌웨어 카탈로그, 고정 패키지 설치 준비, 백업 파일 보관과 FM-1 포팅 작업실. 개인 파일은 계정·원격 업로드 없이 브라우저에 저장합니다. 실제 기기 기록은 사용자가 앱의 최종 버튼을 눌렀을 때만 시작됩니다.
+
+## SMK-37 Pro에서 지금 받을 버전 · 2026-11-22
+
+| 제품 | 서랍에서 먼저 열리는 버전 | 설치 경로 |
+| --- | --- | --- |
+| SLOOP Pro | 2.8.4 | 앱에서 설치. 제작자 릴리스와 Pro·Elite·MKE 파일 일치 |
+| Frodhes | 0.9.13 | 앱에서 설치 |
+| Erik37 | 1.3 | 앱에서 설치 |
+| OberVave | 3.5.2 | 앱에서 설치 |
+| ChoralRoot | 0.43-smk37 | 저장 영역이 바뀌어 제작자 SMK 설치기로 연결. 0.29는 서랍에서 선택 가능 |
+| +VA | 102 | 순정 V016에서 Windows 개인 다운로드 도우미 사용 |
+| sloopDX | 4.0.1-smk37-preview.1 | 이 프로젝트의 실험 포트 |
+
+위 버전은 Elite와 MKE-P37에도 각각 적용됩니다. 상단에서 실물 모델을 선택하면 해당 패키지가 열립니다. 이전 버전은 상세 화면의 **설치할 버전**에서 선택하세요. 제작자 배포 정보는 매일 갱신하며, 기본 설치 버전은 모델별 파일을 검토한 뒤 변경합니다. SLOOP Pro와 FM-1용 SLOOP는 각각 별도 릴리스를 사용합니다. [SLOOP Pro 릴리스](https://github.com/isod89/sloop-pro/releases/latest) · [Frodhes 릴리스](https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.13)
 
 ## 실행
 
@@ -24,7 +36,7 @@ npm run preview
 
 ## 사용할 수 있는 기능
 
-- 7개 제품, 36개 모델별 아티팩트의 출처·버전·제약·백업/복구 정보, 검색과 즐겨찾기.
+- 7개 제품의 모델별 설치 경로와 출처·버전·제약·백업/복구 정보, 검색과 즐겨찾기.
 - 모델별 고정 패키지 다운로드, hash/CRC/모델/영역 검사, 명시적 오프라인 보관.
 - +VA 전용 어댑터: 원저자 파일을 도우미로 받아 설치하고, 별도 초기화 동의 후 128개 기본 음색과 16개 빈 패턴을 기록·읽기 검증합니다.
 - 전체 플래시의 **사용자 검증 기록**, 펌웨어별 프로젝트 파일, 설치 패키지를 구별하는 보관함. 내보내기/가져오기 지원.
@@ -81,4 +93,4 @@ fixtures는 카탈로그의 고정 파일을 `.local/packages`에 내려받아 S
 
 매일 조사: `.github/workflows/pages.yml`, UTC 03:17(한국 12:17), GitHub 예약 실행은 지연되거나 장기 비활동 저장소에서 중단될 수 있으므로 UI에서 실제 확인 시각을 표시한다. `npm run sync:upstream`으로 같은 조사를 수동 실행할 수 있다. 브라우저의 갱신 버튼은 가장 최근 배포된 조사 결과를 불러온다.
 
-Hub의 발견 목록 25개는 **개발 자료 탐색용**이며 설치 가능한 제품 7종/30개 모델별 패키지 항목과 분리된다. 임의 패치·자동 FM-1 포팅·실기 안전성 인증은 제공하지 않는다. [자동 조사 구조](docs/upstream-sync.md), [Frodhes 검토](docs/frodhes-update.md), [OberVave 출처 정정](docs/obervave-provenance.md).
+Hub의 발견 목록은 **개발 자료 탐색용**이다. 서랍의 설치 경로와 모델별 패키지는 개별 검토한다. 임의 패치·자동 FM-1 포팅·실기 안전성 인증은 제공하지 않는다. [자동 조사 구조](docs/upstream-sync.md), [Frodhes 검토](docs/frodhes-update.md), [OberVave 출처 정정](docs/obervave-provenance.md).

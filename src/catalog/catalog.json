@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-12",
+  "reviewedAt": "2026-11-22",
   "products": [
     {
       "id": "sloop-pro",
@@ -21,7 +21,7 @@
       ],
       "sourceAvailable": true,
       "license": "GPL-3.0-only code; mixed assets",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-11-22",
       "sources": [
         "https://github.com/isod89/sloop-pro",
         "https://github.com/isod89/sloop-pro/blob/701844ba0103c434b4fe4467373857b794487b51/LICENSING.md",
@@ -54,7 +54,7 @@
       ],
       "sourceAvailable": false,
       "license": "No redistribution permission established; author-hosted external only",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-11-22",
       "sources": [
         "https://baudgirl.com/work/SMK-37%2BVA/manual",
         "https://baudgirl.com/work/SMK-37%2BVA/install"
@@ -73,8 +73,8 @@
       "category": "그랜드 피아노",
       "features": [
         "Salamander Grand Piano V3의 3단계 강약 샘플",
-        "네 가지 기본 음색·사용자 프리셋 12개",
-        "하프 페달·소스테누토·우나 코르다·현 공명"
+        "그랜드 피아노 음색 4개·사용자 프리셋 12개·하프 페달",
+        "1.3에서 스트링 패드 레이어 추가·지속음의 주기적 울렁임 수정"
       ],
       "limitations": [
         "원저자 experimental 표기를 유지합니다. FM-1 빌드는 실기 미시험입니다.",
@@ -82,16 +82,16 @@
       ],
       "sourceAvailable": true,
       "license": "MPL-2.0 code; CC BY 3.0 piano; OFL fonts; Apache-2.0 SDK",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-11-22",
       "sources": [
         "https://github.com/genkigenki/erik37",
-        "https://github.com/genkigenki/erik37/blob/c06c1f7f9e7864e7ad2552be540280d344676326/LICENSING.md",
-        "https://github.com/genkigenki/erik37/releases/tag/v1.2",
-        "https://github.com/genkigenki/erik37/blob/c06c1f7f9e7864e7ad2552be540280d344676326/CONTROLS.md",
+        "https://github.com/genkigenki/erik37/blob/649aa27c41abdf0be5280e268861fdf6e0ff8154/LICENSING.md",
+        "https://github.com/genkigenki/erik37/releases/tag/v1.3",
+        "https://github.com/genkigenki/erik37/blob/649aa27c41abdf0be5280e268861fdf6e0ff8154/CONTROLS.md",
         "https://genkigenki.github.io/smk37/#fw-erik37"
       ],
-      "manualUrl": "https://github.com/genkigenki/erik37/blob/c06c1f7f9e7864e7ad2552be540280d344676326/CONTROLS.md",
-      "mapping": "K1–K4는 화면의 네 값, K5는 볼륨. 패드 1–4는 기본 음색, 5–16은 사용자 프리셋(길게 눌러 저장). SEQ REC 서스테인, CHORD 소스테누토, SCALE 우나 코르다. 페이더와 K6–K8은 미사용.",
+      "manualUrl": "https://github.com/genkigenki/erik37/blob/649aa27c41abdf0be5280e268861fdf6e0ff8154/CONTROLS.md",
+      "mapping": "패드 1–4로 기본 음색을, 5–16으로 사용자 프리셋을 고릅니다. K1–K4는 화면의 네 값, K5는 볼륨입니다. 1.3에서 K6–K8은 MIDI CC 16–18을, 페이더는 CC 80–83을 채널 1로 전송합니다. SEQ REC는 서스테인, CHORD는 소스테누토, SCALE은 우나 코르다입니다.",
       "color": "#D6BC85",
       "glyph": "♮"
     },
@@ -100,29 +100,30 @@
       "name": "Frodhes",
       "author": "Leonardo Mirabal; SMK port M. Geisler / genkigenki; Dinghy platform zvenson",
       "repository": "https://github.com/leonardoMirabal/frodhes",
-      "description": "해머가 금속 발음체를 때리는 과정을 실시간 계산하는 일렉트릭 피아노입니다. 고정된 0.9.2 SMK 이식판은 네 가지 악기 유형과 트레몰로·페이저·코러스·딜레이·리버브를 제공합니다.",
+      "description": "강하게 누르면 어택이 살아나는 로즈 계열 일렉트릭 피아노입니다. Stage 77과 Suitcase를 포함한 네 가지 EP, 비브라폰, 마림바를 37건반으로 연주할 수 있습니다.",
       "category": "일렉트릭 피아노",
       "features": [
-        "고정 0.9.2 포트: 네 악기 유형의 물리 모델 EP",
-        "트레몰로·페이저·코러스·딜레이·리버브",
-        "건반 강약·서스테인·패드 음색 선택"
+        "물리 모델링 EP 4종·비브라폰·마림바",
+        "10음 동시발음·19개 기본 음색·16개 사용자 프리셋",
+        "서스테인 페달·트레몰로·페이저·코러스·딜레이·리버브"
       ],
       "limitations": [
-        "직접 설치는 검토한 0.9.2 이식판으로 고정하며 experimental입니다.",
-        "기기 프리셋 읽기·자동 복원과 실제 USB 시험은 미구현/미검증입니다."
+        "현재 펌웨어의 프리셋은 제조사나 해당 펌웨어의 도구로 따로 백업하세요.",
+        "SMK에서 업데이트 도중 전원이 끊겼을 때의 복구 경로는 원저자도 실물로 검증하지 않았습니다."
       ],
       "sourceAvailable": true,
       "license": "GPL-3.0-only code; OFL fonts; Apache-2.0 SDK",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-11-22",
       "sources": [
         "https://github.com/leonardoMirabal/frodhes",
-        "https://github.com/genkigenki/frodhes/blob/9f83c0c84bd2659ebe0e435bb98c0b46e2af967a/LICENSING.md",
-        "https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.9",
-        "https://github.com/genkigenki/frodhes/blob/9f83c0c84bd2659ebe0e435bb98c0b46e2af967a/SMK37.md",
+        "https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.13",
+        "https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/docs/SMK37.md",
+        "https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/docs/MANUAL.md",
+        "https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/LICENSING.md",
         "https://leonardomirabal.github.io/frodhes/#install"
       ],
-      "manualUrl": "https://github.com/genkigenki/frodhes/blob/9f83c0c84bd2659ebe0e435bb98c0b46e2af967a/SMK37.md",
-      "mapping": "0.9.2 포트: 37건반 강약과 페달, K1–K4는 현재 화면. 패드로 악기·프리셋·효과·아르페지오·서스테인을 선택하고 페이더로 톤·bark·효과를 조절합니다. 최신 원저자판은 해당 매뉴얼을 따르세요.",
+      "manualUrl": "https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/docs/SMK37.md",
+      "mapping": "0.9.13에서 패드 1–6은 악기 유형, 7–8은 이전·다음 프리셋, 12는 트레몰로/와우입니다. K1은 볼륨, K2는 페이지, K3는 악기 유형, K4는 프리셋, K5–K8은 화면의 네 파라미터를 조절합니다.",
       "color": "#D78F6B",
       "glyph": "≈"
     },
@@ -131,28 +132,30 @@
       "name": "OberVave",
       "author": "Sven Trogus / zvenson",
       "repository": "https://github.com/zvenson/obervave",
-      "description": "아날로그 폴리 신시사이저 계열의 패드·브라스·스트링 소리를 만드는 8보이스 악기입니다. 원저자 3.3.2는 네 트랙과 믹서, 효과, 스텝 시퀀서를 제공하며 통합 사이트의 이전 1.5-beta와 별도 버전입니다.",
+      "description": "패드·브라스·스트링을 연주하는 8보이스 아날로그 스타일 신시사이저입니다. 네 트랙 각각의 음색과 시퀀스를 만들고, 믹서·효과와 함께 여덟 메모리 슬롯에 저장할 수 있습니다.",
       "category": "아날로그 · 스트링",
       "features": [
-        "원저자 3.3.2: 8보이스·네 트랙 신스",
-        "믹서·스텝 시퀀서·마스터 효과",
-        "패드·페이더·휠을 활용한 SMK 매핑"
+        "8보이스·네 트랙 신스와 스텝 시퀀서",
+        "패턴·음색·믹서·효과를 함께 저장하는 8개 슬롯",
+        "3.5.2에서 외부 MIDI 클럭 동기 개선"
       ],
       "limitations": [
-        "원저자 3.3.2와 통합 사이트의 이전 SMK 1.5-beta는 별도 파일입니다.",
-        "이 앱의 실기 설치 기록은 없습니다."
+        "다른 펌웨어에서 전환하면 기존 설정과 사용자 샘플을 잃을 수 있습니다.",
+        "실제 SMK-37 USB 설치와 기기 복원은 미검증입니다."
       ],
       "sourceAvailable": true,
       "license": "GPL-3.0-only code; OFL fonts; MIT mirror; Apache-2.0 SDK; logo font has separate AGPL embedding exception",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-11-22",
       "sources": [
         "https://github.com/zvenson/obervave",
-        "https://github.com/zvenson/obervave/blob/099ccd6f30a83591cea3521efaec6d3546004036/LICENSING.md",
-        "https://github.com/zvenson/obervave/releases/tag/v3.3.2",
-        "https://github.com/zvenson/obervave/blob/099ccd6f30a83591cea3521efaec6d3546004036/README.md",
-        "https://github.com/zvenson/obervave/blob/099ccd6f30a83591cea3521efaec6d3546004036/SMK37.md"
+        "https://github.com/zvenson/obervave/releases/tag/v3.5.2",
+        "https://github.com/zvenson/obervave/blob/4673c4a7579a9dd0260d08febe875ffac9608917/LICENSING.md",
+        "https://github.com/zvenson/obervave/blob/4673c4a7579a9dd0260d08febe875ffac9608917/README.md",
+        "https://github.com/zvenson/obervave/blob/4673c4a7579a9dd0260d08febe875ffac9608917/SMK37.md",
+        "https://github.com/zvenson/obervave/blob/4673c4a7579a9dd0260d08febe875ffac9608917/firmware/src/smk_store.h",
+        "https://github.com/zvenson/obervave/blob/4673c4a7579a9dd0260d08febe875ffac9608917/firmware/src/platform.c"
       ],
-      "manualUrl": "https://github.com/zvenson/obervave/blob/099ccd6f30a83591cea3521efaec6d3546004036/README.md",
+      "manualUrl": "https://github.com/zvenson/obervave/blob/4673c4a7579a9dd0260d08febe875ffac9608917/SMK37.md",
       "mapping": "K1 마스터, K5–K8 화면의 네 파라미터. 패드는 시퀀서, 페이더는 필터·엔벌로프/효과 뱅크, 피치 휠은 벤드, 모드 휠은 비브라토. 원저자 SMK37.md 참조.",
       "color": "#A8A8C7",
       "glyph": "≋"
@@ -162,29 +165,29 @@
       "name": "ChoralRoot",
       "author": "Quixotic7; SMK board port M. Geisler / genkigenki",
       "repository": "https://github.com/Quixotic7/ChoralRootFM1",
-      "description": "건반으로 근음을 누르고 패드로 코드 종류를 고르는 코드 연주 악기입니다. 스트럼·하프·아르페지오·패턴 연주를 제공하며, SMK-37용 0.29는 커뮤니티 시험 빌드입니다.",
+      "description": "건반으로 근음을 누르고 패드로 코드 종류와 확장음을 더하는 악기입니다. 저장한 코드 진행을 한 건반씩 연주하거나, 코드와 베이스에 각각 스트럼·아르페지오를 걸 수 있습니다.",
       "category": "코드 · 아르페지오",
       "features": [
-        "모든 건반으로 근음 연주",
-        "패드로 코드 종류·확장음·LOCK 선택",
-        "스트럼·하프·아르페지오·패턴"
+        "37건반 근음 연주·패드 코드 조합",
+        "Ripchord 진행 가져오기·건반별 코드 연주",
+        "코드·베이스별 스트럼·아르페지오·패턴"
       ],
       "limitations": [
-        "SMK 0.29는 커뮤니티 시험용 pre-release이며 관리자는 SMK 실물을 가지고 있지 않습니다.",
-        "FM-1 최신 0.32를 SMK-37에 보낼 수 없습니다."
+        "0.43-smk37은 제작자의 SMK 전용 설치기를 사용합니다. 0.40부터 폰트와 드럼 리소스 기록 영역이 달라졌습니다.",
+        "원저자 문서는 0.39까지의 사용자 실기 시험을 기록합니다. 0.43의 새 저장 영역은 실기 검증 대기 중입니다."
       ],
       "sourceAvailable": true,
       "license": "GPL-3.0-only code with component licenses; some preset data has no redistribution license",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-11-22",
       "sources": [
         "https://github.com/Quixotic7/ChoralRootFM1",
-        "https://github.com/Quixotic7/ChoralRootFM1/blob/904f275e897948cc2ef364714f4b6982a29c7754/LICENSING.md",
-        "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.29-smk37",
-        "https://github.com/Quixotic7/ChoralRootFM1/blob/904f275e897948cc2ef364714f4b6982a29c7754/SMK37.md",
-        "https://github.com/Quixotic7/ChoralRootFM1/blob/904f275e897948cc2ef364714f4b6982a29c7754/SMK37.md#controls"
+        "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.43-smk37",
+        "https://github.com/Quixotic7/ChoralRootFM1/blob/806809064c2202f7cf129249b952f6ee724025db/SMK37.md",
+        "https://github.com/Quixotic7/ChoralRootFM1/blob/806809064c2202f7cf129249b952f6ee724025db/LICENSING.md",
+        "https://quixotic7.github.io/ChoralRootFM1/webapp/smk37/"
       ],
-      "manualUrl": "https://github.com/Quixotic7/ChoralRootFM1/blob/904f275e897948cc2ef364714f4b6982a29c7754/SMK37.md",
-      "mapping": "패드 1–4 DIM/MIN/MAJ/SUS, 9–12 6/m7/M7/9, 13 LOCK. 모든 건반은 근음, 나머지 패드는 연주 모드. K1 볼륨, K5–K8 화면 값. 0.29 SMK 매뉴얼 기준입니다.",
+      "manualUrl": "https://github.com/Quixotic7/ChoralRootFM1/blob/806809064c2202f7cf129249b952f6ee724025db/SMK37.md",
+      "mapping": "패드 1–4는 DIM/MIN/MAJ/SUS, 9–12는 6/m7/M7/9, 13은 LOCK입니다. K1은 음량, K5–K8은 화면의 네 값입니다. Prog 모드에서는 건반으로 저장한 코드 진행을 연주합니다.",
       "color": "#B6A3C6",
       "glyph": "♬"
     },
@@ -208,7 +211,7 @@
       ],
       "sourceAvailable": true,
       "license": "GPL-3.0-only code; Apache-2.0 msfa; OFL fonts; inherited icon atlas rights restricted",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-11-22",
       "sources": [
         "https://github.com/zvenson/dxsloop",
         "https://github.com/zvenson/dxsloop/blob/8c1035b79d860edcb6f23556910206332669dac8/LICENSING.md",
@@ -251,7 +254,7 @@
         {
           "kind": "published-build",
           "url": "https://github.com/isod89/sloop-pro/releases/tag/v2.8.4",
-          "note": "원저자 공개 파일을 읽어 크기·SHA-256·실제 패키지 identity를 대조했습니다. 파일은 번들하지 않습니다."
+          "note": "설치 화면의 다운로드 파일과 제작자 GitHub 릴리스 파일이 바이트 단위로 일치합니다. 크기·SHA-256·CRC·모델·로더·플래시 영역 검사를 통과했습니다."
         }
       ],
       "family": "sloop-pro",
@@ -267,7 +270,7 @@
         "editorUrl": "https://isod89.github.io/sloop-pro/webapp/editor/"
       },
       "recoveryUrl": "https://github.com/genkigenki/fm1-to-smk37/blob/54252ffa2219e3c9cd7eb70f4e99b361eaa048e1/docs/02-update-and-recovery.md",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-11-22",
       "downloadUrl": "https://isod89.github.io/sloop-pro/firmware/sloop-pro-2.8.4.fwsc",
       "loaderIdentity": "ota-SMK-37 Pro_900"
     },
@@ -299,7 +302,7 @@
         {
           "kind": "published-build",
           "url": "https://github.com/isod89/sloop-pro/releases/tag/v2.8.4",
-          "note": "원저자 공개 파일을 읽어 크기·SHA-256·실제 패키지 identity를 대조했습니다. 파일은 번들하지 않습니다."
+          "note": "설치 화면의 다운로드 파일과 제작자 GitHub 릴리스 파일이 바이트 단위로 일치합니다. 크기·SHA-256·CRC·모델·로더·플래시 영역 검사를 통과했습니다."
         }
       ],
       "family": "sloop-pro",
@@ -315,7 +318,7 @@
         "editorUrl": "https://isod89.github.io/sloop-pro/webapp/editor/"
       },
       "recoveryUrl": "https://github.com/genkigenki/fm1-to-smk37/blob/54252ffa2219e3c9cd7eb70f4e99b361eaa048e1/docs/02-update-and-recovery.md",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-11-22",
       "downloadUrl": "https://isod89.github.io/sloop-pro/firmware/sloop-pro-elite-2.8.4.fwsc",
       "loaderIdentity": "ota-SMK-37 Elite_900"
     },
@@ -347,7 +350,7 @@
         {
           "kind": "published-build",
           "url": "https://github.com/isod89/sloop-pro/releases/tag/v2.8.4",
-          "note": "원저자 공개 파일을 읽어 크기·SHA-256·실제 패키지 identity를 대조했습니다. 파일은 번들하지 않습니다."
+          "note": "설치 화면의 다운로드 파일과 제작자 GitHub 릴리스 파일이 바이트 단위로 일치합니다. 크기·SHA-256·CRC·모델·로더·플래시 영역 검사를 통과했습니다."
         }
       ],
       "family": "sloop-pro",
@@ -363,9 +366,160 @@
         "editorUrl": "https://isod89.github.io/sloop-pro/webapp/editor/"
       },
       "recoveryUrl": "https://github.com/genkigenki/fm1-to-smk37/blob/54252ffa2219e3c9cd7eb70f4e99b361eaa048e1/docs/02-update-and-recovery.md",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-11-22",
       "downloadUrl": "https://isod89.github.io/sloop-pro/firmware/sloop-pro-mke-2.8.4.fwsc",
       "loaderIdentity": "ota-MKE-P37_900"
+    },
+    {
+      "id": "frodhes-0.9.13-mke",
+      "productId": "frodhes",
+      "targetModel": "MKE-P37",
+      "version": "0.9.13",
+      "upstreamVersion": "0.9.13",
+      "portVersion": "0.9.13",
+      "relationship": "official-board-build",
+      "sourceCommit": "183476d9af6462a0c3a3473772da3e94a6df575d",
+      "releaseUrl": "https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.13",
+      "filename": "frodhes-0.9.13-mke-p37.fwsc",
+      "size": 651385,
+      "sha256": "3bb10b9f103362fc9df42b19c5f3bf31b8a9569a364782d76d40b54d377fae9e",
+      "packageIdentity": "MKE-P37_470",
+      "loaderFamily": "felucca-ufw",
+      "method": "direct",
+      "distribution": "fetch-allowed",
+      "status": "published",
+      "externalUrl": "https://leonardomirabal.github.io/frodhes/#install",
+      "evidence": [
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/docs/SMK37.md",
+          "note": "태그에 대응하는 SMK 모델별 파일과 식별자, 저장 영역, 순정 복귀 절차를 확인했습니다."
+        },
+        {
+          "kind": "published-build",
+          "url": "https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.13",
+          "note": "릴리스 파일의 실제 SHA-256·크기, CRC, 앱·로더 모델과 플래시 영역을 확인했습니다. 실물 USB 설치 시험은 수행하지 않았습니다."
+        }
+      ],
+      "family": "frodhes",
+      "prerequisites": [
+        "정확한 실물 모델과 해당 파일의 모델을 대조하세요.",
+        "자기 기기의 전체 백업 검증 기록과 돌아갈 순정 파일·도구를 준비하세요.",
+        "업데이트 도중 전원이 끊겼을 때의 복구 절차를 SMK 전용 매뉴얼에서 확인하세요.",
+        "MKE-P37 순정 설정 첫 섹터 영향과 자기 기기 백업의 복구 방법을 확인하세요."
+      ],
+      "dataImpact": "Frodhes는 같은 계열 버전의 사용자 프리셋과 패턴을 유지하도록 설계됐습니다. 다른 펌웨어에서 옮겨올 때에는 기존 음색을 별도로 백업하세요. MKE-P37은 업데이트 시 순정 설정의 첫 섹터(0x9C000–0x9CFFF)를 덮어쓸 수 있어 자기 기기의 전체 백업이 필요합니다.",
+      "backup": {
+        "scope": "이 앱에는 Frodhes 기기 저장소 백업 어댑터가 없습니다. 외부 도구의 내보낸 파일과 동일 버전 설치 파일을 분리해서 보관합니다.",
+        "editorUrl": null
+      },
+      "recoveryUrl": "https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/docs/SMK37.md#the-way-back-to-stock",
+      "verifiedAt": "2026-11-22",
+      "downloadUrl": "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.13/frodhes-0.9.13-mke-p37.fwsc",
+      "bundled": true,
+      "loaderIdentity": "ota-MKE-P37_900",
+      "sourceArchiveUrl": "https://github.com/leonardoMirabal/frodhes/archive/183476d9af6462a0c3a3473772da3e94a6df575d.zip",
+      "preferred": true
+    },
+    {
+      "id": "frodhes-0.9.13-elite",
+      "productId": "frodhes",
+      "targetModel": "SMK-37 Elite",
+      "version": "0.9.13",
+      "upstreamVersion": "0.9.13",
+      "portVersion": "0.9.13",
+      "relationship": "official-board-build",
+      "sourceCommit": "183476d9af6462a0c3a3473772da3e94a6df575d",
+      "releaseUrl": "https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.13",
+      "filename": "frodhes-0.9.13-smk37-elite.fwsc",
+      "size": 651389,
+      "sha256": "5fb486506ce129293a9e70d36bd87dc9a410b545907cfca39968a3d2416e7765",
+      "packageIdentity": "SMK-37 Elite_470",
+      "loaderFamily": "felucca-ufw",
+      "method": "direct",
+      "distribution": "fetch-allowed",
+      "status": "published",
+      "externalUrl": "https://leonardomirabal.github.io/frodhes/#install",
+      "evidence": [
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/docs/SMK37.md",
+          "note": "태그에 대응하는 SMK 모델별 파일과 식별자, 저장 영역, 순정 복귀 절차를 확인했습니다."
+        },
+        {
+          "kind": "published-build",
+          "url": "https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.13",
+          "note": "릴리스 파일의 실제 SHA-256·크기, CRC, 앱·로더 모델과 플래시 영역을 확인했습니다. 실물 USB 설치 시험은 수행하지 않았습니다."
+        }
+      ],
+      "family": "frodhes",
+      "prerequisites": [
+        "정확한 실물 모델과 해당 파일의 모델을 대조하세요.",
+        "자기 기기의 전체 백업 검증 기록과 돌아갈 순정 파일·도구를 준비하세요.",
+        "업데이트 도중 전원이 끊겼을 때의 복구 절차를 SMK 전용 매뉴얼에서 확인하세요."
+      ],
+      "dataImpact": "Frodhes는 같은 계열 버전의 사용자 프리셋과 패턴을 유지하도록 설계됐습니다. 다른 펌웨어에서 옮겨올 때에는 기존 음색을 별도로 백업하세요.",
+      "backup": {
+        "scope": "이 앱에는 Frodhes 기기 저장소 백업 어댑터가 없습니다. 외부 도구의 내보낸 파일과 동일 버전 설치 파일을 분리해서 보관합니다.",
+        "editorUrl": null
+      },
+      "recoveryUrl": "https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/docs/SMK37.md#the-way-back-to-stock",
+      "verifiedAt": "2026-11-22",
+      "downloadUrl": "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.13/frodhes-0.9.13-smk37-elite.fwsc",
+      "bundled": true,
+      "loaderIdentity": "ota-SMK-37 Elite_900",
+      "sourceArchiveUrl": "https://github.com/leonardoMirabal/frodhes/archive/183476d9af6462a0c3a3473772da3e94a6df575d.zip",
+      "preferred": true
+    },
+    {
+      "id": "frodhes-0.9.13-pro",
+      "productId": "frodhes",
+      "targetModel": "SMK-37 Pro",
+      "version": "0.9.13",
+      "upstreamVersion": "0.9.13",
+      "portVersion": "0.9.13",
+      "relationship": "official-board-build",
+      "sourceCommit": "183476d9af6462a0c3a3473772da3e94a6df575d",
+      "releaseUrl": "https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.13",
+      "filename": "frodhes-0.9.13-smk37-pro.fwsc",
+      "size": 651389,
+      "sha256": "4a30e1ed082bec9e1b8f0035ec4fca42cb4188dddb6b2287ca9c16208d813b63",
+      "packageIdentity": "SMK-37 Pro_470",
+      "loaderFamily": "felucca-ufw",
+      "method": "direct",
+      "distribution": "fetch-allowed",
+      "status": "published",
+      "externalUrl": "https://leonardomirabal.github.io/frodhes/#install",
+      "evidence": [
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/docs/SMK37.md",
+          "note": "태그에 대응하는 SMK 모델별 파일과 식별자, 저장 영역, 순정 복귀 절차를 확인했습니다."
+        },
+        {
+          "kind": "published-build",
+          "url": "https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.13",
+          "note": "릴리스 파일의 실제 SHA-256·크기, CRC, 앱·로더 모델과 플래시 영역을 확인했습니다. 실물 USB 설치 시험은 수행하지 않았습니다."
+        }
+      ],
+      "family": "frodhes",
+      "prerequisites": [
+        "정확한 실물 모델과 해당 파일의 모델을 대조하세요.",
+        "자기 기기의 전체 백업 검증 기록과 돌아갈 순정 파일·도구를 준비하세요.",
+        "업데이트 도중 전원이 끊겼을 때의 복구 절차를 SMK 전용 매뉴얼에서 확인하세요."
+      ],
+      "dataImpact": "Frodhes는 같은 계열 버전의 사용자 프리셋과 패턴을 유지하도록 설계됐습니다. 다른 펌웨어에서 옮겨올 때에는 기존 음색을 별도로 백업하세요.",
+      "backup": {
+        "scope": "이 앱에는 Frodhes 기기 저장소 백업 어댑터가 없습니다. 외부 도구의 내보낸 파일과 동일 버전 설치 파일을 분리해서 보관합니다.",
+        "editorUrl": null
+      },
+      "recoveryUrl": "https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/docs/SMK37.md#the-way-back-to-stock",
+      "verifiedAt": "2026-11-22",
+      "downloadUrl": "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.13/frodhes-0.9.13-smk37-pro.fwsc",
+      "bundled": true,
+      "loaderIdentity": "ota-SMK-37 Pro_900",
+      "sourceArchiveUrl": "https://github.com/leonardoMirabal/frodhes/archive/183476d9af6462a0c3a3473772da3e94a6df575d.zip",
+      "preferred": true
     },
     {
       "id": "frodhes-0.9.2-pro",
@@ -546,7 +700,7 @@
         "editorUrl": "https://baudgirl.com/work/SMK-37%2BVA/device-manager"
       },
       "recoveryUrl": "https://baudgirl.com/work/SMK-37%2BVA/manual",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-11-22",
       "personalHelper": true,
       "downloadUrl": "https://baudgirl.com/fm1/firmware/SMK-37+VA-102.fwsc"
     },
@@ -588,7 +742,7 @@
         "editorUrl": "https://baudgirl.com/work/SMK-37%2BVA/device-manager"
       },
       "recoveryUrl": "https://baudgirl.com/work/SMK-37%2BVA/manual",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-11-22",
       "personalHelper": true,
       "downloadUrl": "https://baudgirl.com/fm1/firmware/SMK-37+VA-102.fwsc"
     },
@@ -630,7 +784,7 @@
         "editorUrl": "https://baudgirl.com/work/SMK-37%2BVA/device-manager"
       },
       "recoveryUrl": "https://baudgirl.com/work/SMK-37%2BVA/manual",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-11-22",
       "personalHelper": true,
       "downloadUrl": "https://baudgirl.com/fm1/firmware/SMK-37+VA-102.fwsc"
     },
@@ -673,6 +827,195 @@
       },
       "recoveryUrl": "https://baudgirl.com/work/SMK-37%2BVA/manual",
       "verifiedAt": "2026-11-09"
+    },
+    {
+      "id": "erik37-1.3-pro",
+      "productId": "erik37",
+      "targetModel": "SMK-37 Pro",
+      "version": "1.3",
+      "upstreamVersion": "1.3",
+      "portVersion": null,
+      "relationship": "original",
+      "sourceCommit": "649aa27c41abdf0be5280e268861fdf6e0ff8154",
+      "releaseUrl": "https://github.com/genkigenki/erik37/releases/tag/v1.3",
+      "filename": "erik37-1.3.fwsc",
+      "size": 651224,
+      "sha256": "a39557d3443086b6efc880bd2e8259bd53a4193c16e4089204b6cf21dd789656",
+      "packageIdentity": "SMK-37 Pro_480103",
+      "loaderFamily": "felucca-ufw",
+      "method": "direct",
+      "distribution": "fetch-allowed",
+      "status": "published",
+      "externalUrl": "https://genkigenki.github.io/smk37/#fw-erik37",
+      "evidence": [
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/genkigenki/erik37/blob/649aa27c41abdf0be5280e268861fdf6e0ff8154/LICENSING.md",
+          "note": "펌웨어는 MPL-2.0, Alexander Holm의 Salamander Grand Piano V3 샘플은 CC BY 3.0으로 배포됩니다."
+        },
+        {
+          "kind": "published-build",
+          "url": "https://github.com/genkigenki/erik37/releases/tag/v1.3",
+          "note": "모델별 릴리스 파일과 배포 저장소의 고정 파일이 일치합니다. SHA-256·CRC·보드 영역 표·로더 식별자를 검사했습니다."
+        }
+      ],
+      "family": "erik37",
+      "prerequisites": [
+        "정확한 실물 모델과 해당 파일의 모델을 대조하세요.",
+        "자기 기기의 전체 백업 검증 기록과 돌아갈 순정 파일·도구를 준비하세요.",
+        "선택한 모델과 기기 응답, 고정 파일 SHA-256·CRC·영역 표를 검사합니다."
+      ],
+      "dataImpact": "원저자에 따르면 Erik37 1.2에서 1.3으로 올릴 때 설정과 사용자 프리셋이 유지됩니다. 예전 프리셋은 스트링 패드 레이어가 꺼진 상태로 열립니다. 다른 펌웨어에서 이동할 때는 현재 데이터를 먼저 백업하세요.",
+      "backup": {
+        "scope": "사용자 프리셋은 기기 자체 저장소에 남지만, 검토 자료에서 에디터 덤프 어댑터는 확인하지 못했습니다. 별도 백업 파일 보관은 가능해도 이 앱이 프리셋을 읽었다고 표시하지 않습니다.",
+        "editorUrl": null
+      },
+      "recoveryUrl": "https://github.com/genkigenki/fm1-to-smk37/blob/54252ffa2219e3c9cd7eb70f4e99b361eaa048e1/docs/02-update-and-recovery.md",
+      "verifiedAt": "2026-11-22",
+      "downloadUrl": "https://raw.githubusercontent.com/genkigenki/smk37/390918fef1a6818b6fe5f622e403ec090bc140a6/firmware/erik37-1.3.fwsc",
+      "loaderIdentity": "ota-SMK-37 Pro_900",
+      "preferred": true
+    },
+    {
+      "id": "erik37-1.3-elite",
+      "productId": "erik37",
+      "targetModel": "SMK-37 Elite",
+      "version": "1.3",
+      "upstreamVersion": "1.3",
+      "portVersion": null,
+      "relationship": "official-board-build",
+      "sourceCommit": "649aa27c41abdf0be5280e268861fdf6e0ff8154",
+      "releaseUrl": "https://github.com/genkigenki/erik37/releases/tag/v1.3",
+      "filename": "erik37-1.3-elite.fwsc",
+      "size": 651228,
+      "sha256": "ef1a39f55d9645eac3511f3dfd8f42daf2b3b372806c0b34c46030988eb9b3ac",
+      "packageIdentity": "SMK-37 Elite_480103",
+      "loaderFamily": "felucca-ufw",
+      "method": "direct",
+      "distribution": "fetch-allowed",
+      "status": "published",
+      "externalUrl": "https://genkigenki.github.io/smk37/#fw-erik37",
+      "evidence": [
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/genkigenki/erik37/blob/649aa27c41abdf0be5280e268861fdf6e0ff8154/LICENSING.md",
+          "note": "펌웨어는 MPL-2.0, Alexander Holm의 Salamander Grand Piano V3 샘플은 CC BY 3.0으로 배포됩니다."
+        },
+        {
+          "kind": "published-build",
+          "url": "https://github.com/genkigenki/erik37/releases/tag/v1.3",
+          "note": "모델별 릴리스 파일과 배포 저장소의 고정 파일이 일치합니다. SHA-256·CRC·보드 영역 표·로더 식별자를 검사했습니다."
+        }
+      ],
+      "family": "erik37",
+      "prerequisites": [
+        "정확한 실물 모델과 해당 파일의 모델을 대조하세요.",
+        "자기 기기의 전체 백업 검증 기록과 돌아갈 순정 파일·도구를 준비하세요.",
+        "선택한 모델과 기기 응답, 고정 파일 SHA-256·CRC·영역 표를 검사합니다."
+      ],
+      "dataImpact": "원저자에 따르면 Erik37 1.2에서 1.3으로 올릴 때 설정과 사용자 프리셋이 유지됩니다. 예전 프리셋은 스트링 패드 레이어가 꺼진 상태로 열립니다. 다른 펌웨어에서 이동할 때는 현재 데이터를 먼저 백업하세요.",
+      "backup": {
+        "scope": "사용자 프리셋은 기기 자체 저장소에 남지만, 검토 자료에서 에디터 덤프 어댑터는 확인하지 못했습니다. 별도 백업 파일 보관은 가능해도 이 앱이 프리셋을 읽었다고 표시하지 않습니다.",
+        "editorUrl": null
+      },
+      "recoveryUrl": "https://github.com/genkigenki/fm1-to-smk37/blob/54252ffa2219e3c9cd7eb70f4e99b361eaa048e1/docs/02-update-and-recovery.md",
+      "verifiedAt": "2026-11-22",
+      "downloadUrl": "https://raw.githubusercontent.com/genkigenki/smk37/390918fef1a6818b6fe5f622e403ec090bc140a6/firmware/erik37-1.3-elite.fwsc",
+      "loaderIdentity": "ota-SMK-37 Elite_900",
+      "preferred": true
+    },
+    {
+      "id": "erik37-1.3-mke",
+      "productId": "erik37",
+      "targetModel": "MKE-P37",
+      "version": "1.3",
+      "upstreamVersion": "1.3",
+      "portVersion": null,
+      "relationship": "official-board-build",
+      "sourceCommit": "649aa27c41abdf0be5280e268861fdf6e0ff8154",
+      "releaseUrl": "https://github.com/genkigenki/erik37/releases/tag/v1.3",
+      "filename": "erik37-1.3-mke.fwsc",
+      "size": 651220,
+      "sha256": "5ad8b59fb83829b4b8904c7a471fe572d51d62da56cb39ace59866e741896f0f",
+      "packageIdentity": "MKE-P37_480103",
+      "loaderFamily": "felucca-ufw",
+      "method": "direct",
+      "distribution": "fetch-allowed",
+      "status": "published",
+      "externalUrl": "https://genkigenki.github.io/smk37/#fw-erik37",
+      "evidence": [
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/genkigenki/erik37/blob/649aa27c41abdf0be5280e268861fdf6e0ff8154/LICENSING.md",
+          "note": "펌웨어는 MPL-2.0, Alexander Holm의 Salamander Grand Piano V3 샘플은 CC BY 3.0으로 배포됩니다."
+        },
+        {
+          "kind": "published-build",
+          "url": "https://github.com/genkigenki/erik37/releases/tag/v1.3",
+          "note": "모델별 릴리스 파일과 배포 저장소의 고정 파일이 일치합니다. SHA-256·CRC·보드 영역 표·로더 식별자를 검사했습니다."
+        }
+      ],
+      "family": "erik37",
+      "prerequisites": [
+        "정확한 실물 모델과 해당 파일의 모델을 대조하세요.",
+        "자기 기기의 전체 백업 검증 기록과 돌아갈 순정 파일·도구를 준비하세요.",
+        "선택한 모델과 기기 응답, 고정 파일 SHA-256·CRC·영역 표를 검사합니다."
+      ],
+      "dataImpact": "원저자에 따르면 Erik37 1.2에서 1.3으로 올릴 때 설정과 사용자 프리셋이 유지됩니다. 예전 프리셋은 스트링 패드 레이어가 꺼진 상태로 열립니다. 다른 펌웨어에서 이동할 때는 현재 데이터를 먼저 백업하세요.",
+      "backup": {
+        "scope": "사용자 프리셋은 기기 자체 저장소에 남지만, 검토 자료에서 에디터 덤프 어댑터는 확인하지 못했습니다. 별도 백업 파일 보관은 가능해도 이 앱이 프리셋을 읽었다고 표시하지 않습니다.",
+        "editorUrl": null
+      },
+      "recoveryUrl": "https://github.com/genkigenki/fm1-to-smk37/blob/54252ffa2219e3c9cd7eb70f4e99b361eaa048e1/docs/02-update-and-recovery.md",
+      "verifiedAt": "2026-11-22",
+      "downloadUrl": "https://raw.githubusercontent.com/genkigenki/smk37/390918fef1a6818b6fe5f622e403ec090bc140a6/firmware/erik37-1.3-mke.fwsc",
+      "loaderIdentity": "ota-MKE-P37_900",
+      "preferred": true
+    },
+    {
+      "id": "erik37-1.3-fm1",
+      "productId": "erik37",
+      "targetModel": "FM-1",
+      "version": "1.3",
+      "upstreamVersion": "1.3",
+      "portVersion": null,
+      "relationship": "official-board-build",
+      "sourceCommit": "649aa27c41abdf0be5280e268861fdf6e0ff8154",
+      "releaseUrl": "https://github.com/genkigenki/erik37/releases/tag/v1.3",
+      "filename": "erik37-1.3-fm1.fwsc",
+      "size": 610108,
+      "sha256": "b89245ff8eac57ee0a86162995b3a45f196a348678988acd25a0bda241c2221b",
+      "packageIdentity": "FM-1_480103",
+      "loaderFamily": "felucca-ufw",
+      "method": "external",
+      "distribution": "external-only",
+      "status": "published",
+      "externalUrl": "https://genkigenki.github.io/smk37/#fw-erik37",
+      "evidence": [
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/genkigenki/erik37/blob/649aa27c41abdf0be5280e268861fdf6e0ff8154/LICENSING.md",
+          "note": "펌웨어는 MPL-2.0, Alexander Holm의 Salamander Grand Piano V3 샘플은 CC BY 3.0으로 배포됩니다."
+        },
+        {
+          "kind": "published-build",
+          "url": "https://github.com/genkigenki/erik37/releases/tag/v1.3",
+          "note": "모델별 릴리스 파일과 배포 저장소의 고정 파일이 일치합니다. SHA-256·CRC·보드 영역 표·로더 식별자를 검사했습니다."
+        }
+      ],
+      "family": "erik37",
+      "prerequisites": [
+        "정확한 실물 모델과 해당 파일의 모델을 대조하세요.",
+        "자기 기기의 전체 백업 검증 기록과 돌아갈 순정 파일·도구를 준비하세요."
+      ],
+      "dataImpact": "원저자에 따르면 Erik37 1.2에서 1.3으로 올릴 때 설정과 사용자 프리셋이 유지됩니다. 예전 프리셋은 스트링 패드 레이어가 꺼진 상태로 열립니다. 다른 펌웨어에서 이동할 때는 현재 데이터를 먼저 백업하세요.",
+      "backup": {
+        "scope": "사용자 프리셋은 기기 자체 저장소에 남지만, 검토 자료에서 에디터 덤프 어댑터는 확인하지 못했습니다. 별도 백업 파일 보관은 가능해도 이 앱이 프리셋을 읽었다고 표시하지 않습니다.",
+        "editorUrl": null
+      },
+      "recoveryUrl": "https://github.com/genkigenki/fm1-to-smk37/blob/54252ffa2219e3c9cd7eb70f4e99b361eaa048e1/docs/02-update-and-recovery.md",
+      "verifiedAt": "2026-11-22",
+      "preferred": true
     },
     {
       "id": "erik37-1.2-pro",
@@ -1004,6 +1347,51 @@
       "loaderIdentity": "ota-SMK-37 Pro_900"
     },
     {
+      "id": "frodhes-0.9.13-fm1",
+      "productId": "frodhes",
+      "targetModel": "FM-1",
+      "version": "0.9.13",
+      "upstreamVersion": "0.9.13",
+      "portVersion": null,
+      "relationship": "original",
+      "sourceCommit": "183476d9af6462a0c3a3473772da3e94a6df575d",
+      "releaseUrl": "https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.13",
+      "filename": "frodhes-0.9.13.fwsc",
+      "size": 612225,
+      "sha256": "f2d50429745b1aa34ea7abd66931397558e34a8b34e3ae517dfc95d78be365cd",
+      "packageIdentity": "FM-1_958",
+      "loaderFamily": "felucca-ufw",
+      "method": "external",
+      "distribution": "external-only",
+      "status": "published",
+      "externalUrl": "https://leonardomirabal.github.io/frodhes/#install",
+      "evidence": [
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/docs/MANUAL.md",
+          "note": "원저자의 FM-1 설치·프리셋 보관·순정 복구 안내를 확인했습니다."
+        },
+        {
+          "kind": "published-build",
+          "url": "https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.13",
+          "note": "FM-1 릴리스 파일의 실제 SHA-256, 크기, CRC, 식별자 FM-1_958과 FM-1 보드 영역을 확인했습니다."
+        }
+      ],
+      "family": "frodhes",
+      "prerequisites": [
+        "정확한 실물 모델과 해당 파일의 모델을 대조하세요.",
+        "자기 기기의 전체 백업 검증 기록과 돌아갈 순정 파일·도구를 준비하세요."
+      ],
+      "dataImpact": "다른 펌웨어의 저장소를 만나는 첫 부팅에서 초기화할 수 있습니다. 재설치 패키지는 사용자 프리셋 백업이 아닙니다.",
+      "backup": {
+        "scope": "이 앱에는 Frodhes 기기 저장소 백업 어댑터가 없습니다. 외부 도구의 내보낸 파일과 동일 버전 설치 파일을 분리해서 보관합니다.",
+        "editorUrl": null
+      },
+      "recoveryUrl": "https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/docs/MANUAL.md#going-back-to-the-original-firmware",
+      "verifiedAt": "2026-11-22",
+      "preferred": true
+    },
+    {
       "id": "frodhes-0.9.9-fm1",
       "productId": "frodhes",
       "targetModel": "FM-1",
@@ -1046,6 +1434,214 @@
       },
       "recoveryUrl": "https://github.com/genkigenki/fm1-to-smk37/blob/54252ffa2219e3c9cd7eb70f4e99b361eaa048e1/docs/02-update-and-recovery.md",
       "verifiedAt": "2026-11-09"
+    },
+    {
+      "id": "obervave-3.5.2-elite",
+      "productId": "obervave",
+      "targetModel": "SMK-37 Elite",
+      "version": "3.5.2",
+      "upstreamVersion": "3.5.2",
+      "portVersion": "3.5.2",
+      "relationship": "official-board-build",
+      "sourceCommit": "4673c4a7579a9dd0260d08febe875ffac9608917",
+      "releaseUrl": "https://github.com/zvenson/obervave/releases/tag/v3.5.2",
+      "filename": "obervave-3.5.2-smk37-elite.fwsc",
+      "size": 651327,
+      "sha256": "60bd3762abd37e5e434bcba3cf29c9906d0b6cb2382f747f52b2fc5491fce7a6",
+      "packageIdentity": "SMK-37 Elite_9535",
+      "loaderFamily": "felucca-ufw",
+      "method": "direct",
+      "distribution": "fetch-allowed",
+      "status": "published",
+      "externalUrl": "https://github.com/zvenson/obervave/releases/tag/v3.5.2",
+      "evidence": [
+        {
+          "kind": "published-build",
+          "url": "https://github.com/zvenson/obervave/releases/tag/v3.5.2",
+          "note": "버전이 명시된 원저자 파일의 크기, SHA-256, CRC 및 보드·로더 식별자를 확인했습니다."
+        },
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/zvenson/obervave/blob/4673c4a7579a9dd0260d08febe875ffac9608917/.github/workflows/release.yml",
+          "note": "태그 소스에서 보드별로 버전 패키지를 만드는 배포 과정을 확인했습니다."
+        },
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/zvenson/obervave/blob/4673c4a7579a9dd0260d08febe875ffac9608917/firmware/src/platform.c",
+          "note": "저장 영역 소유자가 다를 때 설정·사용자 음색과 공유 패턴 슬롯을 지우는 초기화 코드를 확인했습니다."
+        }
+      ],
+      "family": "obervave",
+      "prerequisites": [
+        "실물 모델과 파일을 대조하고, 순정 출발 시 V016을 확인하세요.",
+        "자기 기기의 검증한 전체 플래시 덤프와 모델별 순정 복귀 파일을 보관하세요."
+      ],
+      "dataImpact": "다른 펌웨어에서 처음 전환하면 기존 설정·사용자 음색과 패턴 슬롯이 초기화됩니다. 이 슬롯은 SLOOP 사용자 샘플 영역과 겹칩니다. 현재 펌웨어에서 필요한 자료를 먼저 내보내세요.",
+      "backup": {
+        "scope": "제작자가 안내하는 OberVave 3.5 이상 전용 도구에서 음색·패턴·설정을 파일로 내보낼 수 있습니다.",
+        "editorUrl": "https://thefirmwarehub.com/tools/obervave-backup/"
+      },
+      "recoveryUrl": "https://github.com/genkigenki/fm1-to-smk37/blob/54252ffa2219e3c9cd7eb70f4e99b361eaa048e1/docs/02-update-and-recovery.md",
+      "verifiedAt": "2026-11-22",
+      "downloadUrl": "https://github.com/zvenson/obervave/releases/download/v3.5.2/obervave-3.5.2-smk37-elite.fwsc",
+      "bundled": true,
+      "loaderIdentity": "ota-SMK-37 Elite_900",
+      "sourceArchiveUrl": "https://github.com/zvenson/obervave/archive/4673c4a7579a9dd0260d08febe875ffac9608917.zip",
+      "preferred": true
+    },
+    {
+      "id": "obervave-3.5.2-mke",
+      "productId": "obervave",
+      "targetModel": "MKE-P37",
+      "version": "3.5.2",
+      "upstreamVersion": "3.5.2",
+      "portVersion": "3.5.2",
+      "relationship": "official-board-build",
+      "sourceCommit": "4673c4a7579a9dd0260d08febe875ffac9608917",
+      "releaseUrl": "https://github.com/zvenson/obervave/releases/tag/v3.5.2",
+      "filename": "obervave-3.5.2-smk37-mke.fwsc",
+      "size": 651323,
+      "sha256": "6b42836f7ab88c9fcffacec248ced3d455a85de9525ac0dc5addc7d558526e20",
+      "packageIdentity": "MKE-P37_9535",
+      "loaderFamily": "felucca-ufw",
+      "method": "direct",
+      "distribution": "fetch-allowed",
+      "status": "published",
+      "externalUrl": "https://github.com/zvenson/obervave/releases/tag/v3.5.2",
+      "evidence": [
+        {
+          "kind": "published-build",
+          "url": "https://github.com/zvenson/obervave/releases/tag/v3.5.2",
+          "note": "버전이 명시된 원저자 파일의 크기, SHA-256, CRC 및 보드·로더 식별자를 확인했습니다."
+        },
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/zvenson/obervave/blob/4673c4a7579a9dd0260d08febe875ffac9608917/.github/workflows/release.yml",
+          "note": "태그 소스에서 보드별로 버전 패키지를 만드는 배포 과정을 확인했습니다."
+        },
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/zvenson/obervave/blob/4673c4a7579a9dd0260d08febe875ffac9608917/firmware/src/platform.c",
+          "note": "저장 영역 소유자가 다를 때 설정·사용자 음색과 공유 패턴 슬롯을 지우는 초기화 코드를 확인했습니다."
+        }
+      ],
+      "family": "obervave",
+      "prerequisites": [
+        "실물 모델과 파일을 대조하고, 순정 출발 시 V016을 확인하세요.",
+        "자기 기기의 검증한 전체 플래시 덤프와 모델별 순정 복귀 파일을 보관하세요."
+      ],
+      "dataImpact": "다른 펌웨어에서 처음 전환하면 기존 설정·사용자 음색과 패턴 슬롯이 초기화됩니다. 이 슬롯은 SLOOP 사용자 샘플 영역과 겹칩니다. 현재 펌웨어에서 필요한 자료를 먼저 내보내세요.",
+      "backup": {
+        "scope": "제작자가 안내하는 OberVave 3.5 이상 전용 도구에서 음색·패턴·설정을 파일로 내보낼 수 있습니다.",
+        "editorUrl": "https://thefirmwarehub.com/tools/obervave-backup/"
+      },
+      "recoveryUrl": "https://github.com/genkigenki/fm1-to-smk37/blob/54252ffa2219e3c9cd7eb70f4e99b361eaa048e1/docs/02-update-and-recovery.md",
+      "verifiedAt": "2026-11-22",
+      "downloadUrl": "https://github.com/zvenson/obervave/releases/download/v3.5.2/obervave-3.5.2-smk37-mke.fwsc",
+      "bundled": true,
+      "loaderIdentity": "ota-MKE-P37_900",
+      "sourceArchiveUrl": "https://github.com/zvenson/obervave/archive/4673c4a7579a9dd0260d08febe875ffac9608917.zip",
+      "preferred": true
+    },
+    {
+      "id": "obervave-3.5.2-pro",
+      "productId": "obervave",
+      "targetModel": "SMK-37 Pro",
+      "version": "3.5.2",
+      "upstreamVersion": "3.5.2",
+      "portVersion": "3.5.2",
+      "relationship": "official-board-build",
+      "sourceCommit": "4673c4a7579a9dd0260d08febe875ffac9608917",
+      "releaseUrl": "https://github.com/zvenson/obervave/releases/tag/v3.5.2",
+      "filename": "obervave-3.5.2-smk37.fwsc",
+      "size": 651327,
+      "sha256": "6baf6925b89e0b79ba1aa56ddc788cf58370e12ab321bdad4254c40c7ddd58b1",
+      "packageIdentity": "SMK-37 Pro_9535",
+      "loaderFamily": "felucca-ufw",
+      "method": "direct",
+      "distribution": "fetch-allowed",
+      "status": "published",
+      "externalUrl": "https://github.com/zvenson/obervave/releases/tag/v3.5.2",
+      "evidence": [
+        {
+          "kind": "published-build",
+          "url": "https://github.com/zvenson/obervave/releases/tag/v3.5.2",
+          "note": "버전이 명시된 원저자 파일의 크기, SHA-256, CRC 및 보드·로더 식별자를 확인했습니다."
+        },
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/zvenson/obervave/blob/4673c4a7579a9dd0260d08febe875ffac9608917/.github/workflows/release.yml",
+          "note": "태그 소스에서 보드별로 버전 패키지를 만드는 배포 과정을 확인했습니다."
+        },
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/zvenson/obervave/blob/4673c4a7579a9dd0260d08febe875ffac9608917/firmware/src/platform.c",
+          "note": "저장 영역 소유자가 다를 때 설정·사용자 음색과 공유 패턴 슬롯을 지우는 초기화 코드를 확인했습니다."
+        }
+      ],
+      "family": "obervave",
+      "prerequisites": [
+        "실물 모델과 파일을 대조하고, 순정 출발 시 V016을 확인하세요.",
+        "자기 기기의 검증한 전체 플래시 덤프와 모델별 순정 복귀 파일을 보관하세요."
+      ],
+      "dataImpact": "다른 펌웨어에서 처음 전환하면 기존 설정·사용자 음색과 패턴 슬롯이 초기화됩니다. 이 슬롯은 SLOOP 사용자 샘플 영역과 겹칩니다. 현재 펌웨어에서 필요한 자료를 먼저 내보내세요.",
+      "backup": {
+        "scope": "제작자가 안내하는 OberVave 3.5 이상 전용 도구에서 음색·패턴·설정을 파일로 내보낼 수 있습니다.",
+        "editorUrl": "https://thefirmwarehub.com/tools/obervave-backup/"
+      },
+      "recoveryUrl": "https://github.com/genkigenki/fm1-to-smk37/blob/54252ffa2219e3c9cd7eb70f4e99b361eaa048e1/docs/02-update-and-recovery.md",
+      "verifiedAt": "2026-11-22",
+      "downloadUrl": "https://github.com/zvenson/obervave/releases/download/v3.5.2/obervave-3.5.2-smk37.fwsc",
+      "bundled": true,
+      "loaderIdentity": "ota-SMK-37 Pro_900",
+      "sourceArchiveUrl": "https://github.com/zvenson/obervave/archive/4673c4a7579a9dd0260d08febe875ffac9608917.zip",
+      "preferred": true
+    },
+    {
+      "id": "obervave-3.5.2-fm1",
+      "productId": "obervave",
+      "targetModel": "FM-1",
+      "version": "3.5.2",
+      "upstreamVersion": "3.5.2",
+      "portVersion": null,
+      "relationship": "original",
+      "sourceCommit": "4673c4a7579a9dd0260d08febe875ffac9608917",
+      "releaseUrl": "https://github.com/zvenson/obervave/releases/tag/v3.5.2",
+      "filename": "obervave-3.5.2.fwsc",
+      "size": 612223,
+      "sha256": "3e13b127c8cb1094e6c0266e4bbd31eea4e762db561dc21ae0a81b685c58251d",
+      "packageIdentity": "FM-1_9535",
+      "loaderFamily": "felucca-ufw",
+      "method": "external",
+      "distribution": "external-only",
+      "status": "published",
+      "externalUrl": "https://github.com/zvenson/obervave/releases/tag/v3.5.2",
+      "evidence": [
+        {
+          "kind": "published-build",
+          "url": "https://github.com/zvenson/obervave/releases/tag/v3.5.2",
+          "note": "버전이 명시된 원저자 파일의 크기, SHA-256, CRC 및 보드·로더 식별자를 확인했습니다."
+        },
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/zvenson/obervave/blob/4673c4a7579a9dd0260d08febe875ffac9608917/.github/workflows/release.yml",
+          "note": "태그 소스에서 보드별로 버전 패키지를 만드는 배포 과정을 확인했습니다."
+        }
+      ],
+      "family": "obervave",
+      "prerequisites": [
+        "정확한 실물 모델과 해당 파일의 모델을 대조하세요.",
+        "자기 기기의 전체 백업 검증 기록과 돌아갈 순정 파일·도구를 준비하세요."
+      ],
+      "dataImpact": "다른 펌웨어의 사용자 자료 보존·복원을 보장하지 않습니다. 전환 전에 해당 펌웨어의 백업을 별도 파일로 보관하세요.",
+      "backup": {
+        "scope": "제작자가 안내하는 OberVave 3.5 이상 전용 도구에서 음색·패턴·설정을 파일로 내보낼 수 있습니다.",
+        "editorUrl": "https://thefirmwarehub.com/tools/obervave-backup/"
+      },
+      "recoveryUrl": "https://github.com/genkigenki/fm1-to-smk37/blob/54252ffa2219e3c9cd7eb70f4e99b361eaa048e1/docs/02-update-and-recovery.md",
+      "verifiedAt": "2026-11-22",
+      "sourceArchiveUrl": "https://github.com/zvenson/obervave/archive/4673c4a7579a9dd0260d08febe875ffac9608917.zip",
+      "preferred": true
     },
     {
       "id": "obervave-3.3.2-elite",
@@ -1260,6 +1856,184 @@
       "sourceArchiveUrl": "https://github.com/zvenson/obervave/archive/792535d23ef4265475b1c2f9895ca30e857fe596.zip"
     },
     {
+      "id": "choralroot-0.43-pro",
+      "productId": "choralroot",
+      "targetModel": "SMK-37 Pro",
+      "version": "0.43-smk37",
+      "upstreamVersion": "0.43",
+      "portVersion": "0.43-smk37",
+      "relationship": "official-board-build",
+      "sourceCommit": "806809064c2202f7cf129249b952f6ee724025db",
+      "releaseUrl": "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.43-smk37",
+      "filename": "choralroot-0.43-smk37.fwsc",
+      "size": 701045,
+      "sha256": "a7268c17303a3aa0293490a7e132b124be6d47d7d9ca4a246d846638919fb124",
+      "packageIdentity": "SMK-37 Pro_920",
+      "loaderFamily": "felucca-ufw",
+      "method": "external",
+      "distribution": "external-only",
+      "status": "published",
+      "externalUrl": "https://quixotic7.github.io/ChoralRootFM1/webapp/smk37/",
+      "evidence": [
+        {
+          "kind": "published-build",
+          "url": "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.43-smk37",
+          "note": "모델별 기본·1코어 파일의 크기, SHA-256, CRC 및 모델·로더 식별자를 확인했습니다."
+        },
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/Quixotic7/ChoralRootFM1/blob/806809064c2202f7cf129249b952f6ee724025db/SMK37.md#storage",
+          "note": "0.43 패키지의 flash.bin은 0xA9000까지이며 Drawer에서 지원하는 기존 영역을 넘습니다."
+        }
+      ],
+      "family": "choralroot",
+      "prerequisites": [
+        "Chrome 또는 Edge에서 제작자의 SMK 전용 설치기를 열고 USB로 연결합니다.",
+        "기본판이 멈추는 기기는 제작자 설치기에서 Single core를 선택할 수 있습니다."
+      ],
+      "dataImpact": "다른 펌웨어에서 옮기면 첫 부팅 때 ChoralRoot 저장 영역을 초기화합니다. 초기 0.22 포트의 음색을 보존하려면 제작자 안내대로 0.29.2-smk37로 한 번 부팅한 뒤 올리세요.",
+      "backup": {
+        "scope": "기존 ChoralRoot의 데이터는 제작자 SMK 설치기가 설치 전 파일로 백업합니다. 다른 펌웨어의 음색은 해당 에디터에서 별도로 내보내세요.",
+        "editorUrl": "https://quixotic7.github.io/ChoralRootFM1/webapp/smk37/"
+      },
+      "recoveryUrl": "https://github.com/Quixotic7/ChoralRootFM1/blob/806809064c2202f7cf129249b952f6ee724025db/SMK37.md#going-back-to-the-stock-firmware",
+      "verifiedAt": "2026-11-22",
+      "loaderIdentity": "ota-SMK-37 Pro_900",
+      "preferred": true
+    },
+    {
+      "id": "choralroot-0.43-elite",
+      "productId": "choralroot",
+      "targetModel": "SMK-37 Elite",
+      "version": "0.43-smk37",
+      "upstreamVersion": "0.43",
+      "portVersion": "0.43-smk37",
+      "relationship": "official-board-build",
+      "sourceCommit": "806809064c2202f7cf129249b952f6ee724025db",
+      "releaseUrl": "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.43-smk37",
+      "filename": "choralroot-0.43-smk37-elite.fwsc",
+      "size": 701045,
+      "sha256": "e2e7fd8a3e6bd1cae458e7f348ca840c8e42b7a6dc069139b96aecf8f45ed722",
+      "packageIdentity": "SMK-37 Elite_920",
+      "loaderFamily": "felucca-ufw",
+      "method": "external",
+      "distribution": "external-only",
+      "status": "published",
+      "externalUrl": "https://quixotic7.github.io/ChoralRootFM1/webapp/smk37/",
+      "evidence": [
+        {
+          "kind": "published-build",
+          "url": "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.43-smk37",
+          "note": "모델별 기본·1코어 파일의 크기, SHA-256, CRC 및 모델·로더 식별자를 확인했습니다."
+        },
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/Quixotic7/ChoralRootFM1/blob/806809064c2202f7cf129249b952f6ee724025db/SMK37.md#storage",
+          "note": "0.43 패키지의 flash.bin은 0xA9000까지이며 Drawer에서 지원하는 기존 영역을 넘습니다."
+        }
+      ],
+      "family": "choralroot",
+      "prerequisites": [
+        "Chrome 또는 Edge에서 제작자의 SMK 전용 설치기를 열고 USB로 연결합니다.",
+        "기본판이 멈추는 기기는 제작자 설치기에서 Single core를 선택할 수 있습니다."
+      ],
+      "dataImpact": "다른 펌웨어에서 옮기면 첫 부팅 때 ChoralRoot 저장 영역을 초기화합니다. 초기 0.22 포트의 음색을 보존하려면 제작자 안내대로 0.29.2-smk37로 한 번 부팅한 뒤 올리세요.",
+      "backup": {
+        "scope": "기존 ChoralRoot의 데이터는 제작자 SMK 설치기가 설치 전 파일로 백업합니다. 다른 펌웨어의 음색은 해당 에디터에서 별도로 내보내세요.",
+        "editorUrl": "https://quixotic7.github.io/ChoralRootFM1/webapp/smk37/"
+      },
+      "recoveryUrl": "https://github.com/Quixotic7/ChoralRootFM1/blob/806809064c2202f7cf129249b952f6ee724025db/SMK37.md#going-back-to-the-stock-firmware",
+      "verifiedAt": "2026-11-22",
+      "loaderIdentity": "ota-SMK-37 Elite_900",
+      "preferred": true
+    },
+    {
+      "id": "choralroot-0.43-mke",
+      "productId": "choralroot",
+      "targetModel": "MKE-P37",
+      "version": "0.43-smk37",
+      "upstreamVersion": "0.43",
+      "portVersion": "0.43-smk37",
+      "relationship": "official-board-build",
+      "sourceCommit": "806809064c2202f7cf129249b952f6ee724025db",
+      "releaseUrl": "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.43-smk37",
+      "filename": "choralroot-0.43-smk37-mke.fwsc",
+      "size": 701041,
+      "sha256": "b851e6d3858da47ba04fe9e18c70f7b9a758791012a1dd123a5a7ffdae82f88a",
+      "packageIdentity": "MKE-P37_920",
+      "loaderFamily": "felucca-ufw",
+      "method": "external",
+      "distribution": "external-only",
+      "status": "published",
+      "externalUrl": "https://quixotic7.github.io/ChoralRootFM1/webapp/smk37/",
+      "evidence": [
+        {
+          "kind": "published-build",
+          "url": "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.43-smk37",
+          "note": "모델별 기본·1코어 파일의 크기, SHA-256, CRC 및 모델·로더 식별자를 확인했습니다."
+        },
+        {
+          "kind": "source-reviewed",
+          "url": "https://github.com/Quixotic7/ChoralRootFM1/blob/806809064c2202f7cf129249b952f6ee724025db/SMK37.md#storage",
+          "note": "0.43 패키지의 flash.bin은 0xA9000까지이며 Drawer에서 지원하는 기존 영역을 넘습니다."
+        }
+      ],
+      "family": "choralroot",
+      "prerequisites": [
+        "Chrome 또는 Edge에서 제작자의 SMK 전용 설치기를 열고 USB로 연결합니다.",
+        "기본판이 멈추는 기기는 제작자 설치기에서 Single core를 선택할 수 있습니다."
+      ],
+      "dataImpact": "다른 펌웨어에서 옮기면 첫 부팅 때 ChoralRoot 저장 영역을 초기화합니다. 초기 0.22 포트의 음색을 보존하려면 제작자 안내대로 0.29.2-smk37로 한 번 부팅한 뒤 올리세요.",
+      "backup": {
+        "scope": "기존 ChoralRoot의 데이터는 제작자 SMK 설치기가 설치 전 파일로 백업합니다. 다른 펌웨어의 음색은 해당 에디터에서 별도로 내보내세요.",
+        "editorUrl": "https://quixotic7.github.io/ChoralRootFM1/webapp/smk37/"
+      },
+      "recoveryUrl": "https://github.com/Quixotic7/ChoralRootFM1/blob/806809064c2202f7cf129249b952f6ee724025db/SMK37.md#going-back-to-the-stock-firmware",
+      "verifiedAt": "2026-11-22",
+      "loaderIdentity": "ota-MKE-P37_900",
+      "preferred": true
+    },
+    {
+      "id": "choralroot-0.43-fm1",
+      "productId": "choralroot",
+      "targetModel": "FM-1",
+      "version": "0.43",
+      "upstreamVersion": "0.43",
+      "portVersion": null,
+      "relationship": "original",
+      "sourceCommit": "806809064c2202f7cf129249b952f6ee724025db",
+      "releaseUrl": "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.43",
+      "filename": "choralroot-0.43.fwsc",
+      "size": 676628,
+      "sha256": "200939f25a28649b24d7fb8b52e01c6439dab34950b02bc2ac4bc24047e23ef9",
+      "packageIdentity": null,
+      "loaderFamily": "felucca-ufw",
+      "method": "external",
+      "distribution": "external-only",
+      "status": "published",
+      "externalUrl": "https://quixotic7.github.io/ChoralRootFM1/",
+      "evidence": [
+        {
+          "kind": "published-build",
+          "url": "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.43",
+          "note": "원저자 FM-1 전용 배포의 파일 크기와 공개 SHA-256을 확인했습니다."
+        }
+      ],
+      "family": "choralroot",
+      "prerequisites": [
+        "정확한 실물 모델과 해당 파일의 모델을 대조하세요.",
+        "자기 기기의 전체 백업 검증 기록과 돌아갈 순정 파일·도구를 준비하세요."
+      ],
+      "dataImpact": "FM-1 전용 패키지입니다. 기존 ChoralRoot 데이터는 제작자 설치기에서 백업하세요.",
+      "backup": {
+        "scope": "FM-1용 제작자 설치기의 백업 기능을 사용하세요.",
+        "editorUrl": "https://quixotic7.github.io/ChoralRootFM1/"
+      },
+      "recoveryUrl": "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.43",
+      "verifiedAt": "2026-11-22",
+      "preferred": true
+    },
+    {
       "id": "choralroot-0.29-pro-1core",
       "productId": "choralroot",
       "targetModel": "SMK-37 Pro",
@@ -1297,7 +2071,7 @@
         "복귀용 순정 파일·M-UPGRADE·전체 덤프 및 ChoralRoot 백업을 먼저 준비하세요.",
         "선택한 모델과 기기 응답, 고정 파일 SHA-256·CRC·영역 표를 검사합니다."
       ],
-      "dataImpact": "FM-1 최신 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
+      "dataImpact": "FM-1용 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
       "backup": {
         "scope": "원저자 SMK 시험 설치기는 이미 ChoralRoot인 기기를 먼저 파일로 백업한다고 문서화합니다. 이 앱은 그 백업 프로토콜을 구현하지 않습니다.",
         "editorUrl": null
@@ -1345,7 +2119,7 @@
         "복귀용 순정 파일·M-UPGRADE·전체 덤프 및 ChoralRoot 백업을 먼저 준비하세요.",
         "선택한 모델과 기기 응답, 고정 파일 SHA-256·CRC·영역 표를 검사합니다."
       ],
-      "dataImpact": "FM-1 최신 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
+      "dataImpact": "FM-1용 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
       "backup": {
         "scope": "원저자 SMK 시험 설치기는 이미 ChoralRoot인 기기를 먼저 파일로 백업한다고 문서화합니다. 이 앱은 그 백업 프로토콜을 구현하지 않습니다.",
         "editorUrl": null
@@ -1393,7 +2167,7 @@
         "복귀용 순정 파일·M-UPGRADE·전체 덤프 및 ChoralRoot 백업을 먼저 준비하세요.",
         "선택한 모델과 기기 응답, 고정 파일 SHA-256·CRC·영역 표를 검사합니다."
       ],
-      "dataImpact": "FM-1 최신 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
+      "dataImpact": "FM-1용 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
       "backup": {
         "scope": "원저자 SMK 시험 설치기는 이미 ChoralRoot인 기기를 먼저 파일로 백업한다고 문서화합니다. 이 앱은 그 백업 프로토콜을 구현하지 않습니다.",
         "editorUrl": null
@@ -1441,7 +2215,7 @@
         "복귀용 순정 파일·M-UPGRADE·전체 덤프 및 ChoralRoot 백업을 먼저 준비하세요.",
         "선택한 모델과 기기 응답, 고정 파일 SHA-256·CRC·영역 표를 검사합니다."
       ],
-      "dataImpact": "FM-1 최신 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
+      "dataImpact": "FM-1용 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
       "backup": {
         "scope": "원저자 SMK 시험 설치기는 이미 ChoralRoot인 기기를 먼저 파일로 백업한다고 문서화합니다. 이 앱은 그 백업 프로토콜을 구현하지 않습니다.",
         "editorUrl": null
@@ -1489,7 +2263,7 @@
         "복귀용 순정 파일·M-UPGRADE·전체 덤프 및 ChoralRoot 백업을 먼저 준비하세요.",
         "선택한 모델과 기기 응답, 고정 파일 SHA-256·CRC·영역 표를 검사합니다."
       ],
-      "dataImpact": "FM-1 최신 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
+      "dataImpact": "FM-1용 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
       "backup": {
         "scope": "원저자 SMK 시험 설치기는 이미 ChoralRoot인 기기를 먼저 파일로 백업한다고 문서화합니다. 이 앱은 그 백업 프로토콜을 구현하지 않습니다.",
         "editorUrl": null
@@ -1537,7 +2311,7 @@
         "복귀용 순정 파일·M-UPGRADE·전체 덤프 및 ChoralRoot 백업을 먼저 준비하세요.",
         "선택한 모델과 기기 응답, 고정 파일 SHA-256·CRC·영역 표를 검사합니다."
       ],
-      "dataImpact": "FM-1 최신 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
+      "dataImpact": "FM-1용 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
       "backup": {
         "scope": "원저자 SMK 시험 설치기는 이미 ChoralRoot인 기기를 먼저 파일로 백업한다고 문서화합니다. 이 앱은 그 백업 프로토콜을 구현하지 않습니다.",
         "editorUrl": null
@@ -1570,7 +2344,7 @@
         {
           "kind": "published-build",
           "url": "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.32",
-          "note": "원저자 최신 FM-1 릴리스 metadata 확인. 모델 identity는 이 파일에서 따로 읽지 않았으며 SMK 설치 대상이 아닙니다."
+          "note": "원저자 FM-1 릴리스 metadata 확인. 모델 identity는 이 파일에서 따로 읽지 않았으며 SMK 설치 대상이 아닙니다."
         }
       ],
       "family": "choralroot",
@@ -1578,7 +2352,7 @@
         "정확한 실물 모델과 해당 파일의 모델을 대조하세요.",
         "자기 기기의 전체 백업 검증 기록과 돌아갈 순정 파일·도구를 준비하세요."
       ],
-      "dataImpact": "FM-1 최신 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
+      "dataImpact": "FM-1용 0.32를 SMK-37로 설치하지 않습니다. 1-core 대체 파일은 별도 해시를 가진 시험용 패키지입니다.",
       "backup": {
         "scope": "원저자 SMK 시험 설치기는 이미 ChoralRoot인 기기를 먼저 파일로 백업한다고 문서화합니다. 이 앱은 그 백업 프로토콜을 구현하지 않습니다.",
         "editorUrl": null

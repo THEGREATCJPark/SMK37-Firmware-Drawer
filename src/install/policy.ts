@@ -9,7 +9,9 @@ export const TRANSITIONS = [
   { family: 'sloop-pro', version: 900, evidence: 'source-reviewed' },
   { family: 'frodhes', version: 470, evidence: 'source-reviewed' },
   { family: 'erik37', version: 480102, evidence: 'source-reviewed' },
+  { family: 'erik37', version: 480103, evidence: 'source-reviewed' },
   { family: 'obervave', version: 9533, evidence: 'source-reviewed' },
+  { family: 'obervave', version: 9535, evidence: 'source-reviewed' },
   { family: 'choralroot', version: 920, evidence: 'source-reviewed' },
   { family: 'va', version: 102, evidence: 'source-reviewed' },
 ] as const;

@@ -18,6 +18,7 @@ export const ProductSchema = z.object({
 });
 export const ArtifactSchema = z.object({
   id: z.string().regex(/^[a-z0-9.-]+$/), productId: z.string(), targetModel: ModelSchema,
+  preferred: z.boolean().optional(),
   version: z.string(), upstreamVersion: z.string().nullable(), portVersion: z.string().nullable(),
   relationship: z.enum(['original', 'official-board-build', 'community-port']),
   sourceCommit: z.string().regex(/^[a-f0-9]{40}$/).nullable(), releaseUrl: url,
@@ -47,6 +48,14 @@ export const CatalogSchema = z.object({
 }).superRefine((c, ctx) => {
   for (const list of [c.products, c.artifacts]) {
     if (new Set(list.map(x => x.id)).size !== list.length) ctx.addIssue({ code: 'custom', message: '중복 ID' });
+  }
+  const defaults = new Set<string>();
+  for (const a of c.artifacts.filter(a => a.preferred)) {
+    const key = a.productId + '/' + a.targetModel;
+    if (defaults.has(key) || a.status !== 'published' || a.method === 'unavailable') {
+      ctx.addIssue({ code: 'custom', message: '제품·모델별 기본값은 공개된 설치 경로 하나여야 합니다.' });
+    }
+    defaults.add(key);
   }
   for (const a of c.artifacts) if (!c.products.some(p => p.id === a.productId)) {
     ctx.addIssue({ code: 'custom', message: '제품 없는 아티팩트' });

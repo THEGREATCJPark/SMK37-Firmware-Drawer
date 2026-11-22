@@ -14,6 +14,12 @@ test('다섯 펌웨어·세 모델 모두 같은 화면에서 패키지를 받�
     await page.getByLabel('실물 모델').selectOption(model);
     for(const name of ['SLOOP Pro','Frodhes','Erik37','OberVave','ChoralRoot']){
       await page.getByRole('button',{name:name+' 열기',exact:true}).click();
+      if(name==='ChoralRoot'){
+        await expect(page.locator('.detail-context')).toContainText('0.43-smk37');
+        await expect(page.getByRole('button',{name:'개발자 설치 페이지',exact:true})).toBeVisible();
+        const suffix={'SMK-37 Pro':'pro','SMK-37 Elite':'elite','MKE-P37':'mke'}[model];
+        await page.getByLabel('설치할 버전').selectOption('choralroot-0.29-'+suffix);
+      }
       await page.getByRole('button',{name:'파일 검사·설치 준비',exact:true}).click();
       await page.getByRole('button',{name:'이 웹에서 패키지 받기',exact:true}).click();
       await expect(page.getByRole('button',{name:'패키지 다시 받기',exact:true})).toBeEnabled();

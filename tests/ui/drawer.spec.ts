@@ -47,7 +47,7 @@ test('같은 앱의 두 탭 연결 차단 · 지연된 MIDI 목록 갱신 (모�
 
 test('오프라인 보관 bytes가 손상되면 metadata가 같아도 SHA 검사에서 거절한다',async({page})=>{
   await page.goto('/');await page.getByRole('button',{name:'Frodhes 열기',exact:true}).click();await page.getByRole('button',{name:'파일 검사·설치 준비'}).click();
-  await page.getByLabel('설치 패키지 파일').setInputFiles('.local/packages/frodhes-0.9.2.fwsc');await page.getByRole('button',{name:'검증 후 오프라인 보관'}).click();await expect(page.getByRole('button',{name:'다시 검증·보관'})).toBeVisible();
+  await page.getByLabel('설치 패키지 파일').setInputFiles('.local/packages/frodhes-0.9.13-smk37-pro.fwsc');await page.getByRole('button',{name:'검증 후 오프라인 보관'}).click();await expect(page.getByRole('button',{name:'다시 검증·보관'})).toBeVisible();
   await page.evaluate(()=>new Promise<void>((resolve,reject)=>{const open=indexedDB.open('smk37-personal-drawer');open.onerror=()=>reject(open.error);open.onsuccess=()=>{const db=open.result;const tx=db.transaction('backups','readwrite');const store=tx.objectStore('backups');const read=store.getAll();read.onsuccess=()=>{const b=read.result[0];b.bytes[1000]^=1;store.put(b);};tx.oncomplete=()=>{db.close();resolve();};tx.onerror=()=>reject(tx.error);};}));
   await page.reload();await page.getByRole('button',{name:'Frodhes 열기',exact:true}).click();await page.getByRole('button',{name:'파일 검사·설치 준비'}).click();await page.getByRole('button',{name:'다시 검증·보관'}).click();
   await expect(page.getByText(/SHA-256.*다릅니다/)).toBeVisible();await expect(page.getByRole('button',{name:'호환성·파일 검사'})).toBeDisabled();
@@ -64,7 +64,7 @@ test('+VA도 외부 설치기로 이동하지 않고 개인 다운로드 도우�
 test('실제 패키지 명시적 보관 · 오프라인 앱과 파일 재검증',async({page,context})=>{
   await page.goto('/');await page.evaluate(()=>navigator.serviceWorker.ready);await page.reload();
   await page.getByRole('button',{name:'Frodhes 열기',exact:true}).click();await page.getByRole('button',{name:'파일 검사·설치 준비'}).click();
-  await page.getByLabel('설치 패키지 파일').setInputFiles('.local/packages/frodhes-0.9.2.fwsc');
+  await page.getByLabel('설치 패키지 파일').setInputFiles('.local/packages/frodhes-0.9.13-smk37-pro.fwsc');
   await page.getByRole('button',{name:'검증 후 오프라인 보관'}).click();await expect(page.getByRole('button',{name:'다시 검증·보관'})).toBeVisible();
   await page.getByRole('button',{name:'닫기',exact:true}).click();await context.setOffline(true);await page.reload();
   await expect(page.locator('.firmware-card')).toHaveCount(7);await page.getByRole('button',{name:'Frodhes 열기',exact:true}).click();await page.getByRole('button',{name:'파일 검사·설치 준비'}).click();

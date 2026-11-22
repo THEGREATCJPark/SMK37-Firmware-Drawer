@@ -1,4 +1,18 @@
-# Frodhes 0.9.10 update review
+# Frodhes package review
+
+## Frodhes 0.9.13
+
+Reviewed on 2026-11-22. The release includes distinct SMK-37 Pro, Elite and MKE-P37 builds. The annotated tag resolves to commit `183476d9af6462a0c3a3473772da3e94a6df575d`. The three model-specific, versioned files passed the Drawer's production package validator. Their sizes and SHA-256 hashes match the GitHub release asset metadata. Each app identifies as `<model>_470` and its bundled loader identifies as `ota-<model>_900`. Each loader has the same SHA-256 as the corresponding 0.9.10 loader below. [Release](https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.13) · [Source and licensing](https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/LICENSING.md)
+
+| Model | Bytes | SHA-256 |
+| --- | ---: | --- |
+| SMK-37 Pro | 651389 | `4a30e1ed082bec9e1b8f0035ec4fca42cb4188dddb6b2287ca9c16208d813b63` |
+| SMK-37 Elite | 651389 | `5fb486506ce129293a9e70d36bd87dc9a410b545907cfca39968a3d2416e7765` |
+| MKE-P37 | 651385 | `3bb10b9f103362fc9df42b19c5f3bf31b8a9569a364782d76d40b54d377fae9e` |
+
+Drawer validation covered package structure, CRC, identity, flash layout and loader identity. Physical USB installation was untested. The SMK manual records owner reports and flags uncertainty about recovery after power loss during staging. It also documents the overlap with stock settings sector `0x9C000–0x9CFFF` on MKE-P37. [SMK-specific instructions](https://github.com/leonardoMirabal/frodhes/blob/183476d9af6462a0c3a3473772da3e94a6df575d/docs/SMK37.md)
+
+## Frodhes 0.9.10 update review
 
 Reviewed 2026-11-12. The official [v0.9.10 release](https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.10) was published 2026-11-10 14:29:24 UTC. Three model-specific, versioned SMK packages were downloaded with `gh release download`, without contacting hardware. Existing 0.9.2 and 0.9.9 records remain available.
 

@@ -88,7 +88,9 @@ export default function App() {
       else throw new Error('새 창이 차단되었습니다. 브라우저의 팝업 설정을 확인한 뒤 다시 눌러 주세요.');
     } catch (e) { tab?.close(); onError(e); }
   }
-  const active = selected ? artifactsFor(selected.id,model).find(a=>a.id===artifactId)??primaryArtifact(selected.id,model) : undefined;
+  const modelVersions = selected ? artifactsFor(selected.id, model) : [];
+  const installable = modelVersions.filter(a => a.status === 'published' && a.method !== 'unavailable');
+  const active = selected ? modelVersions.find(a => a.id === artifactId) ?? primaryArtifact(selected.id, model) : undefined;
   const visible = catalog.products.filter(product => {
     const artifact = primaryArtifact(product.id,model);
     return (view!=='favorites' || favorites.includes(product.id)) &&
@@ -168,7 +170,7 @@ export default function App() {
     {selected && active && <Modal title={selected.name} wide busy={busy} onClose={() => void closeDetail().catch(onError)}>
       <div className="detail-context"><span>{selected.category}</span><span>{model} · {active.version}</span></div>
       {install && active.method==='direct' ? <InstallPanel key={active.id} artifact={active} model={model} approvalBlock={approvalProblem(updates.snapshot,active)} onBusy={onBusy} onError={onError} onExternal={a => void external(a)} onBackups={() => { void closeDetail(); setView('backups'); }}/>:<>
-        <p className="detail-description">{selected.description}</p>{artifactsFor(selected.id,model).filter(a=>a.method==='direct').length>1&&<label>설치할 버전<select aria-label="설치할 버전" value={active.id} onChange={e=>setArtifactId(e.target.value)}>{artifactsFor(selected.id,model).filter(a=>a.method==='direct').map(a=><option key={a.id} value={a.id}>{a.version} · {a.filename}</option>)}</select></label>}
+        <p className="detail-description">{selected.description}</p>{installable.length>1&&<label>설치할 버전<select aria-label="설치할 버전" value={active.id} onChange={e=>setArtifactId(e.target.value)}>{installable.map(a=><option key={a.id} value={a.id}>{a.version} · {a.method==='external'?'개발자 설치기':a.filename}</option>)}</select></label>}
         <div className="detail-actions">
           {active.method==='direct'?<button className="button" onClick={() => setInstall(true)}>파일 검사·설치 준비 <ArrowRight aria-hidden="true"/></button>:active.method==='external'?<button className="button" onClick={() => void external(active)}>개발자 설치 페이지 <ArrowUpRight aria-hidden="true"/></button>:<button className="button" onClick={() => { setSelected(null); setView('porting'); }}>포팅 준비하기 <ArrowRight aria-hidden="true"/></button>}
           <a className="button secondary" href={selected.manualUrl} target="_blank" rel="noreferrer">매뉴얼 <ArrowUpRight aria-hidden="true"/></a>
@@ -178,7 +180,7 @@ export default function App() {
       <PackageEvidence artifact={active} snapshot={updates.snapshot}/>
       <details className="detail-fold" open={!install}><summary>버전·기능·데이터 안내 <ChevronDown aria-hidden="true"/></summary>
         <section className="detail-section"><h3>내 모델의 배포 버전</h3><p className="hint">원본 최신판과 SMK 포트는 서로 다른 버전일 수 있습니다</p>
-          {artifactsFor(selected.id,model).map(a => <div className="version-row" key={a.id}><div><b>{a.version}</b><span>원본 {a.upstreamVersion??'미확인'} / SMK 포트 {a.portVersion??'해당 없음'}</span><code>{a.packageIdentity??'패키지 identity 미확인'}</code></div><span className="pill muted">{a.experimental?'실험 포트 · 실기 미검증':a.method==='direct'?'앱에서 설치':a.status==='port-required'?'포팅 필요':'외부 설치'}</span><a className="icon-button" href={a.releaseUrl} target="_blank" rel="noreferrer" aria-label={`${a.version} 배포 출처`}><ArrowUpRight aria-hidden="true"/></a></div>)}
+          {modelVersions.map(a => <div className="version-row" key={a.id}><div><b>{a.version}</b><span>원본 {a.upstreamVersion??'미확인'} / SMK 포트 {a.portVersion??'해당 없음'}</span><code>{a.packageIdentity??'패키지 identity 미확인'}</code></div><span className="pill muted">{a.experimental?'실험 포트 · 실기 미검증':a.method==='direct'?'앱에서 설치':a.status==='port-required'?'포팅 필요':'외부 설치'}</span><a className="icon-button" href={a.releaseUrl} target="_blank" rel="noreferrer" aria-label={`${a.version} 배포 출처`}><ArrowUpRight aria-hidden="true"/></a></div>)}
         </section>
         <section className="detail-section"><h3>패널과 기능</h3><p>{selected.mapping}</p><ul>{selected.features.map(f => <li key={f}>{f}</li>)}</ul></section>
         <section className="detail-section"><h3>데이터 보관과 복귀</h3><p>{active.backup.scope}</p>{active.backup.editorUrl && <a className="inline-link" href={active.backup.editorUrl} target="_blank" rel="noreferrer">개발자 백업·에디터 <ArrowUpRight aria-hidden="true"/></a>}<p className="notice">{active.dataImpact}</p><ul className="limitations">{selected.limitations.map(l => <li key={l}>{l}</li>)}</ul><a className="inline-link" href={active.recoveryUrl} target="_blank" rel="noreferrer">공식 복귀·복구 안내 <ArrowUpRight aria-hidden="true"/></a></section>

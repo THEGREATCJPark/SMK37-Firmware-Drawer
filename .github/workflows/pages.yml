@@ -28,6 +28,8 @@ jobs:
       - run: npm run fixtures
       - run: npm test
       - run: npm run build
+      - name: Check model-specific downloads and release selection in Chrome
+        run: npm run test:ui -- --project=chrome tests/ui/download.spec.ts tests/ui/updates.spec.ts
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
